@@ -1,4 +1,4 @@
-`   public class ops
+   public class ops
 {
 	[DllImport("FcrDLLWin32.dll")]
 	static extern bool SetInit(byte[] iniSettings, int len);
@@ -31,6 +31,3 @@
 	}
 }
 
-
-
-`
